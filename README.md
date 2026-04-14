@@ -1,52 +1,29 @@
-\# Nova Old
-
+# Nova Old
 Leaked source of the now deprecated Nova menu for Pixel Gun 3D. This source is 100% vibecoded and it is not at all recommended to paste from here, you're better off using Boykisser-Central source.
 
-
-
-\## Screenshots of Source Code
-
-
+## Screenshots of Source Code
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/1.png" width="700">
+</p>
 
-&#x20; <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/1.png" width="700">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/2.png" width="700">
+</p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/3.png" width="700">
 </p>
 
 
 
-<p align="center">
+## Prerequisites
+- cURL I think
+- Minhook
+- zLib maybe
 
-&#x20; <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/2.png" width="700">
-
-</p>
-
-
-
-<p align="center">
-
-&#x20; <img src="https://raw.githubusercontent.com/xdCraze/Nova-Old/main/Pictures/3.png" width="700">
-
-</p>
-
-
-
-\## Prerequisites
-
-\- cURL I think
-
-\- Minhook
-
-\- zLib maybe
-
-
-
-\## Misc
-
+## Misc
 For further help, join my Discord: https://discord.gg/N8b4d6e46g
 
-
-
-Please \*\*star\*\* if you can!
+Please **star** if you can!
 
